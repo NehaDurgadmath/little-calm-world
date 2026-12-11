@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Nia's Little Calm World</title>
+  <meta name="description" content="A tiny moonlit village for when your head feels loud. Breathe, sip tea, post a letter, pop a worry. No sign-up, no ads.">
+  <meta name="theme-color" content="#28245A">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Nia's Little Calm World">
+  <meta property="og:description" content="A tiny moonlit village for when your head feels loud.">
+  <meta property="og:url" content="https://nehadurgadmath.github.io/little-calm-world/">
+  <meta property="og:image" content="https://nehadurgadmath.github.io/little-calm-world/preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2328245A'/%3E%3Cpath d='M42 46a18 18 0 1 1-8-33 15 15 0 0 0 15 24 18 18 0 0 1-7 9z' fill='%23FFD58A'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-room="village">
+  <div class="film" id="film" aria-hidden="true"></div>
+  <div class="sky" id="sky" aria-hidden="true"></div>
+
+  <header class="top">
+    <button id="back" class="chip" type="button" hidden>Back to village</button>
+    <div class="top-right">
+      <button id="mute" class="chip" type="button" aria-pressed="false">Sound on</button>
+      <button id="share" class="chip" type="button">Share</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="village">
+      <div class="hello">
+        <img class="friend" id="friend" alt="A little friend holding tulips for you" hidden>
+        <h1>Nia's little calm world</h1>
+        <p>Tap a place. Stay as long as you like.</p>
+      </div>
+      <div class="map" id="map">
+        <svg class="path" id="path" aria-hidden="true"><path></path></svg>
+        <ul class="places" id="places"></ul>
+      </div>
+      <p class="promise" id="promise">No sign-up. No ads. Your letters and worries are never sent anywhere.</p>
+    </section>
+    <section id="room" hidden></section>
+  </main>
+
+  <footer class="foot">
+    <button id="help-open" type="button">Need real help?</button>
+  </footer>
+
+  <dialog id="help" aria-labelledby="help-title">
+    <h2 id="help-title">You deserve a real person</h2>
+    <p id="help-lead">If things feel too heavy, please talk to someone. It's okay to ask.</p>
+    <ul>
+      <li><strong>Australia</strong> Lifeline <a href="tel:131114">13 11 14</a>, or text <a href="sms:0477131114">0477 13 11 14</a></li>
+      <li><strong>India</strong> Tele-MANAS <a href="tel:14416">14416</a></li>
+      <li><strong>US and Canada</strong> call or text <a href="tel:988">988</a></li>
+      <li><strong>Anywhere else</strong> <a href="https://findahelpline.com" target="_blank" rel="noopener">findahelpline.com</a></li>
+    </ul>
+    <p>In danger right now? Call emergency services: 000 in Australia, 112 in India, 911 in the US and Canada.</p>
+    <p class="small">This little world is for a quiet moment. It isn't therapy or medical advice.</p>
+    <button class="btn" id="help-close" type="button">Close</button>
+  </dialog>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/media.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/sprites.js"></script>
+  <script src="js/forest.js"></script>
+  <script src="js/town.js"></script>
+  <script src="js/tea.js"></script>
+  <script src="js/mail.js"></script>
+  <script src="js/chimes.js"></script>
+  <script src="js/quiet.js"></script>
+  <script src="js/bubbles.js"></script>
+  <script src="js/galaxy.js"></script>
+  <script src="js/pages.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/puzzle.js"></script>
+  <script src="js/hunt.js"></script>
+  <script src="js/seek.js"></script>
+  <script src="js/games.js"></script>
+  <script src="js/window.js"></script>
+  <script src="js/mirror.js"></script>
+  <script src="js/wall.js"></script>
+  <script src="js/village.js"></script>
+</body>
+</html>
