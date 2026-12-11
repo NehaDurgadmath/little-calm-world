@@ -52,4 +52,5 @@ Plain HTML, CSS and JavaScript. The village drawings are SVG and canvas. Rain, m
 
 Font: [Mali](https://github.com/cadsondemak/Mali), SIL Open Font License (see `fonts/OFL.txt`).
 
-Made with care by Nia 💜
+Made with care by Nia 💜.
+
