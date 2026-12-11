@@ -1,6 +1,6 @@
 /* Where each cut-out sits on the forest sheets. Made from Nia's pictures. */
 window.CALM_FOREST = {
-  sheets: {trees: 'media/forest-trees.webp', plants: 'media/forest-plants.webp', back: 'media/forest-back.webp'},
+  sheets: {trees: 'forest-trees.webp', plants: 'forest-plants.webp', back: 'forest-back.webp'},
   at: {
     bigoak: ['trees', 0, 0, 637, 700],
     cloudtree: ['trees', 641, 0, 564, 540],

@@ -1,6 +1,6 @@
 /* Paper cut-out storybook, at night. */
-@font-face { font-family: 'Mali'; font-weight: 400; font-display: swap; src: url('../fonts/mali-400.woff2') format('woff2'); }
-@font-face { font-family: 'Mali'; font-weight: 600; font-display: swap; src: url('../fonts/mali-600.woff2') format('woff2'); }
+@font-face { font-family: 'Mali'; font-weight: 400; font-display: swap; src: url('mali-400.woff2') format('woff2'); }
+@font-face { font-family: 'Mali'; font-weight: 600; font-display: swap; src: url('mali-600.woff2') format('woff2'); }
 
 :root {
   --night: #28245a;
